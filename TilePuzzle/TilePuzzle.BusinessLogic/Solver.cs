@@ -26,6 +26,7 @@ namespace TilePuzzleBusinessLogic
 
         public Solver()
         {
+            //TODO: Add non-default constructor, taking in objects for different start and end points.
             int[,] start = { { 1, 5, 2 }, { 6, 3, 8 }, { 0, 7, 4 } };
             int[,] end = { { 1, 2, 3 }, { 4, 5, 6 }, { 7, 8, 0 } };
             EightPuzzleStateNode origin = new EightPuzzleStateNode(start, end);

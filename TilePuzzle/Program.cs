@@ -3,15 +3,15 @@ using TilePuzzleBusinessLogic;
 //TODO: Create namespace for this entry point.
 namespace TilePuzzle
 {
-      public class Program : Solver 
+      public class Program 
     {
-        //TODO: Move default constructor and other methods from base class to this class.
-        public Program() : base()
+        public Program() 
         {
         }
         public static void Main(String [] args)
         {
-            Program solver = new Program();
+            Solver solver = new Solver();
+            //TODO: replace with something that allows for args to give different variations of class.
             solver.Solve();
         }
     }
